@@ -2,7 +2,14 @@
   "cash": 9163.676233772638,
   "starting_equity": 10000.0,
   "realized_pnl": -836.3237662273655,
-  "position": null,
+  "position": {
+    "side": "long",
+    "size": 414.04645914390875,
+    "entry": 160.614,
+    "stop": 160.28202000000002,
+    "take_profit": 161.27796,
+    "opened_at": "2026-12-04T13:46:37.306533+00:00"
+  },
   "trades": [
     {
       "event": "open",
@@ -615,6 +622,15 @@
       "pnl": 353.53,
       "reason": "take-profit",
       "time": "2026-12-01T13:45:10.089340+00:00"
+    },
+    {
+      "event": "open",
+      "side": "long",
+      "price": 160.614,
+      "size": 414.0465,
+      "stop": 160.282,
+      "take_profit": 161.278,
+      "time": "2026-12-04T13:46:37.306540+00:00"
     }
   ]
 }
